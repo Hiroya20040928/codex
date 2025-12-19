@@ -1,0 +1,144 @@
+[0.269s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'psycho_nav']
+[0.269s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['psycho_nav'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7b7f6736e0b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7b7f6745fbb0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7b7f6745fbb0>>)
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.350s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.350s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hiroya0928/codex'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.350s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.351s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.366s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.367s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extensions ['ignore', 'ignore_ament_install']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extension 'ignore'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extension 'ignore_ament_install'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extensions ['colcon_pkg']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extension 'colcon_pkg'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extensions ['colcon_meta']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extension 'colcon_meta'
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extensions ['ros']
+[0.368s] Level 1:colcon.colcon_core.package_identification:_identify(psycho_nav) by extension 'ros'
+[0.372s] DEBUG:colcon.colcon_core.package_identification:Package 'psycho_nav' with type 'ros.ament_python' and name 'psycho_nav'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['ignore', 'ignore_ament_install']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'ignore'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'ignore_ament_install'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['colcon_pkg']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'colcon_pkg'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['colcon_meta']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'colcon_meta'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['ros']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'ros'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['cmake', 'python']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'cmake'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'python'
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extensions ['python_setup_py']
+[0.374s] Level 1:colcon.colcon_core.package_identification:_identify(tmp) by extension 'python_setup_py'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['ignore', 'ignore_ament_install']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ignore'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ignore_ament_install'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['colcon_pkg']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'colcon_pkg'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['colcon_meta']
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'colcon_meta'
+[0.375s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['ros']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'ros'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['cmake', 'python']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'cmake'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'python'
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extensions ['python_setup_py']
+[0.376s] Level 1:colcon.colcon_core.package_identification:_identify(tools) by extension 'python_setup_py'
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.410s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.410s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.415s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/hiroya0928/codex/install
+[0.415s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/hiroya0928/limo_ws/install
+[0.418s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 466 installed packages in /opt/ros/humble
+[0.421s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'cmake_args' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'cmake_target' from command line to 'None'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'cmake_clean_cache' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'cmake_clean_first' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'cmake_force_configure' from command line to 'False'
+[0.520s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'ament_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'catkin_cmake_args' from command line to 'None'
+[0.521s] Level 5:colcon.colcon_core.verb:set package 'psycho_nav' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.521s] DEBUG:colcon.colcon_core.verb:Building package 'psycho_nav' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hiroya0928/codex/build/psycho_nav', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hiroya0928/codex/install/psycho_nav', 'merge_install': False, 'path': '/home/hiroya0928/codex/psycho_nav', 'symlink_install': False, 'test_result_base': None}
+[0.521s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.523s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.523s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/hiroya0928/codex/psycho_nav' with build type 'ament_python'
+[0.523s] Level 1:colcon.colcon_core.shell:create_environment_hook('psycho_nav', 'ament_prefix_path')
+[0.542s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/hook/ament_prefix_path.ps1'
+[0.546s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/hook/ament_prefix_path.dsv'
+[0.547s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/hook/ament_prefix_path.sh'
+[0.549s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.549s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.907s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/hiroya0928/codex/psycho_nav'
+[0.908s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.908s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.753s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hiroya0928/codex/psycho_nav': PYTHONPATH=/home/hiroya0928/codex/build/psycho_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/psycho_nav build --build-base /home/hiroya0928/codex/build/psycho_nav/build install --record /home/hiroya0928/codex/build/psycho_nav/install.log --single-version-externally-managed install_data
+[2.234s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hiroya0928/codex/psycho_nav' returned '0': PYTHONPATH=/home/hiroya0928/codex/build/psycho_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/psycho_nav build --build-base /home/hiroya0928/codex/build/psycho_nav/build install --record /home/hiroya0928/codex/build/psycho_nav/install.log --single-version-externally-managed install_data
+[2.239s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav' for CMake module files
+[2.240s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav' for CMake config files
+[2.242s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav/lib'
+[2.243s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav/bin'
+[2.243s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav/lib/pkgconfig/psycho_nav.pc'
+[2.243s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages'
+[2.243s] Level 1:colcon.colcon_core.shell:create_environment_hook('psycho_nav', 'pythonpath')
+[2.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/hook/pythonpath.ps1'
+[2.244s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/hook/pythonpath.dsv'
+[2.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/hook/pythonpath.sh'
+[2.245s] Level 1:colcon.colcon_core.environment:checking '/home/hiroya0928/codex/install/psycho_nav/bin'
+[2.246s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(psycho_nav)
+[2.246s] INFO:colcon.colcon_core.shell:Creating package script '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/package.ps1'
+[2.247s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/package.dsv'
+[2.249s] INFO:colcon.colcon_core.shell:Creating package script '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/package.sh'
+[2.250s] INFO:colcon.colcon_core.shell:Creating package script '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/package.bash'
+[2.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/package.zsh'
+[2.253s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hiroya0928/codex/install/psycho_nav/share/colcon-core/packages/psycho_nav)
+[2.254s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.254s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.255s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.255s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.323s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[2.323s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.323s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.324s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.325s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[2.325s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.326s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hiroya0928/codex/install/local_setup.ps1'
+[2.327s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hiroya0928/codex/install/_local_setup_util_ps1.py'
+[2.330s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hiroya0928/codex/install/setup.ps1'
+[2.333s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hiroya0928/codex/install/local_setup.sh'
+[2.334s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hiroya0928/codex/install/_local_setup_util_sh.py'
+[2.335s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hiroya0928/codex/install/setup.sh'
+[2.337s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hiroya0928/codex/install/local_setup.bash'
+[2.338s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hiroya0928/codex/install/setup.bash'
+[2.339s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hiroya0928/codex/install/local_setup.zsh'
+[2.340s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hiroya0928/codex/install/setup.zsh'

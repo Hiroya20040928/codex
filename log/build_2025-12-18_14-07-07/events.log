@@ -1,0 +1,60 @@
+[0.000000] (-) TimerEvent: {}
+[0.000712] (psycho_nav) JobQueued: {'identifier': 'psycho_nav', 'dependencies': OrderedDict()}
+[0.000848] (psycho_nav) JobStarted: {'identifier': 'psycho_nav'}
+[0.098831] (-) TimerEvent: {}
+[0.199458] (-) TimerEvent: {}
+[0.299997] (-) TimerEvent: {}
+[0.400729] (-) TimerEvent: {}
+[0.501390] (-) TimerEvent: {}
+[0.602300] (-) TimerEvent: {}
+[0.702817] (-) TimerEvent: {}
+[0.803616] (-) TimerEvent: {}
+[0.904035] (-) TimerEvent: {}
+[1.004593] (-) TimerEvent: {}
+[1.077110] (psycho_nav) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/psycho_nav', 'build', '--build-base', '/home/hiroya0928/codex/build/psycho_nav/build', 'install', '--record', '/home/hiroya0928/codex/build/psycho_nav/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/hiroya0928/codex/psycho_nav', 'env': {'GZ_SIM_SYSTEM_PLUGIN_PATH': '/usr/lib/x86_64-linux-gnu/gz-sim9-plugins-9.1.0', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'hiroya0928', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/hiroya0928/limo_ws/install/limo_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'WT_PROFILE_ID': '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}', 'HOME': '/home/hiroya0928', 'OLDPWD': '/home/hiroya0928', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/hiroya0928/limo_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'hiroya0928', 'NAME': 'Hiroya', 'WSL_INTEROP': '/run/WSL/62536_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/hiroya0928/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/java8path:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/hiroy/AppData/Local/Muse Hub/lib:/mnt/c/Program Files/Youlean/Youlean Loudness Meter 2:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Users/hiroy/AppData/Local/Programs/Python/Python312/Scripts/:/mnt/c/Users/hiroy/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/hiroy/.cargo/bin:/mnt/c/Users/hiroy/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/hiroy/AppData/Roaming/Programs/Zero Install:/mnt/c/Users/hiroy/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/hiroy/AppData/Local/Microsoft/WinGet/Links:/snap/bin', 'GZ_PHYSICS_ENGINE_PATH': '/usr/lib/x86_64-linux-gnu/gz-physics-8/engine-plugins', 'WT_SESSION': '5597aa73-2e73-405c-a00b-9ca475b7257a', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/hiroya0928/limo_ws/install/limo_base:/home/hiroya0928/limo_ws/install/limo_msgs:/home/hiroya0928/limo_ws/install/limo_description:/home/hiroya0928/limo_ws/install/limo_car:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/hiroya0928/codex/build/psycho_nav', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/hiroya0928/codex/build/psycho_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages:/home/hiroya0928/limo_ws/install/limo_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'GZ_SIM_PHYSICS_ENGINE_PATH': '/usr/lib/x86_64-linux-gnu/gz-physics-8/engine-plugins/libgz-physics8-dartsim-plugin.so', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/hiroya0928/limo_ws/install/limo_base:/home/hiroya0928/limo_ws/install/limo_msgs:/home/hiroya0928/limo_ws/install/limo_description:/home/hiroya0928/limo_ws/install/limo_car', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}, 'shell': False}
+[1.104830] (-) TimerEvent: {}
+[1.205273] (-) TimerEvent: {}
+[1.233582] (psycho_nav) StderrLine: {'line': b"/home/hiroya0928/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[1.233827] (psycho_nav) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[1.305548] (-) TimerEvent: {}
+[1.325593] (psycho_nav) StdoutLine: {'line': b'running egg_info\n'}
+[1.339342] (psycho_nav) StdoutLine: {'line': b'writing ../build/psycho_nav/psycho_nav.egg-info/PKG-INFO\n'}
+[1.341440] (psycho_nav) StdoutLine: {'line': b'writing dependency_links to ../build/psycho_nav/psycho_nav.egg-info/dependency_links.txt\n'}
+[1.342451] (psycho_nav) StdoutLine: {'line': b'writing entry points to ../build/psycho_nav/psycho_nav.egg-info/entry_points.txt\n'}
+[1.343483] (psycho_nav) StdoutLine: {'line': b'writing requirements to ../build/psycho_nav/psycho_nav.egg-info/requires.txt\n'}
+[1.343965] (psycho_nav) StdoutLine: {'line': b'writing top-level names to ../build/psycho_nav/psycho_nav.egg-info/top_level.txt\n'}
+[1.374518] (psycho_nav) StdoutLine: {'line': b"reading manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'\n"}
+[1.375724] (psycho_nav) StdoutLine: {'line': b"writing manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'\n"}
+[1.375888] (psycho_nav) StdoutLine: {'line': b'running build\n'}
+[1.376129] (psycho_nav) StdoutLine: {'line': b'running build_py\n'}
+[1.376363] (psycho_nav) StdoutLine: {'line': b'copying psycho_nav/high_level_planner.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav\n'}
+[1.377836] (psycho_nav) StdoutLine: {'line': b'copying psycho_nav/visualization.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav\n'}
+[1.378268] (psycho_nav) StdoutLine: {'line': b'copying psycho_nav/psychology_model.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav\n'}
+[1.379466] (psycho_nav) StdoutLine: {'line': b'copying psycho_nav/__init__.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav\n'}
+[1.379800] (psycho_nav) StdoutLine: {'line': b'copying psycho_nav/slam_nav_bridge.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav\n'}
+[1.380051] (psycho_nav) StdoutLine: {'line': b'copying psycho_nav/low_level_mpc.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav\n'}
+[1.380797] (psycho_nav) StdoutLine: {'line': b'running install\n'}
+[1.384089] (psycho_nav) StdoutLine: {'line': b'running install_lib\n'}
+[1.400465] (psycho_nav) StdoutLine: {'line': b'running install_data\n'}
+[1.400897] (psycho_nav) StdoutLine: {'line': b'copying resource/psycho_nav -> /home/hiroya0928/codex/install/psycho_nav/share/ament_index/resource_index/packages\n'}
+[1.401519] (psycho_nav) StdoutLine: {'line': b'copying package.xml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav\n'}
+[1.402937] (psycho_nav) StdoutLine: {'line': b'copying config/persona.yaml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config\n'}
+[1.403830] (psycho_nav) StdoutLine: {'line': b'copying config/mpc.yaml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config\n'}
+[1.404454] (psycho_nav) StdoutLine: {'line': b'copying launch/gazebo_nav2.launch.py -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/launch\n'}
+[1.405227] (psycho_nav) StdoutLine: {'line': b'copying worlds/tourist_square.world -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/worlds\n'}
+[1.405636] (-) TimerEvent: {}
+[1.405923] (psycho_nav) StdoutLine: {'line': b'running install_egg_info\n'}
+[1.419713] (psycho_nav) StdoutLine: {'line': b"removing '/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav-0.1.0-py3.10.egg-info' (and everything under it)\n"}
+[1.422894] (psycho_nav) StdoutLine: {'line': b'Copying ../build/psycho_nav/psycho_nav.egg-info to /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav-0.1.0-py3.10.egg-info\n'}
+[1.427905] (psycho_nav) StdoutLine: {'line': b'running install_scripts\n'}
+[1.505905] (-) TimerEvent: {}
+[1.550015] (psycho_nav) StdoutLine: {'line': b'Installing high_level_planner script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav\n'}
+[1.551317] (psycho_nav) StdoutLine: {'line': b'Installing low_level_mpc script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav\n'}
+[1.551727] (psycho_nav) StdoutLine: {'line': b'Installing mpc_visualizer script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav\n'}
+[1.551880] (psycho_nav) StdoutLine: {'line': b'Installing psychology_model script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav\n'}
+[1.552130] (psycho_nav) StdoutLine: {'line': b'Installing slam_nav_bridge script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav\n'}
+[1.552385] (psycho_nav) StdoutLine: {'line': b"writing list of installed files to '/home/hiroya0928/codex/build/psycho_nav/install.log'\n"}
+[1.586794] (psycho_nav) CommandEnded: {'returncode': 0}
+[1.606058] (-) TimerEvent: {}
+[1.607028] (psycho_nav) JobEnded: {'identifier': 'psycho_nav', 'rc': 0}
+[1.608835] (-) EventReactorShutdown: {}

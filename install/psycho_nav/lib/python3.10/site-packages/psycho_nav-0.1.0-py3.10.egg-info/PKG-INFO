@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: psycho_nav
+Version: 0.1.0
+Summary: Psychology-aware MPC navigation stack for dense tourist areas.
+Author: Maintainer
+Author-email: maintainer@example.com
+Maintainer: Maintainer
+Maintainer-email: maintainer@example.com
+License: MIT
+Keywords: ROS2,Nav2,MPC,Agilex LIMO,psychology
+Requires-Dist: setuptools
+Dynamic: author
+Dynamic: author-email
+Dynamic: keywords
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

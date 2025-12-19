@@ -1,0 +1,13 @@
+short_horizon_mpc:
+  ros__parameters:
+    mpc:
+      horizon: 14
+      dt: 0.2
+      max_speed: 1.0
+      max_yaw_rate: 1.2
+      wheelbase: 0.256
+      solver: shooting
+      weighting:
+        tracking: 1.0
+        smoothness: 0.4
+        psychological: 2.0

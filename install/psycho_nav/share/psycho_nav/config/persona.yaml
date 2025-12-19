@@ -1,0 +1,56 @@
+personas:
+  default:
+    age_group: adult
+    gender: unspecified
+    cultural_zone: global_north
+    comfort_radius: 0.7
+    personal_space: 0.5
+    cohesion_strength: 0.3
+    preferred_side: right
+    reaction_time: 0.6
+    anxiety_gain: 1.6
+    impatience_gain: 1.4
+    trust_gain: 2.0
+    speed_mean: 1.2
+    speed_std: 0.2
+    pedestrian_field_of_view: 120.0
+    literature_sources:
+      - Helbing1995_social_force
+      - Hall1966_proxemics
+      - Moussaid2010_anticipatory_gap
+  youth_female:
+    age_group: youth
+    gender: female
+    cultural_zone: east_asia
+    comfort_radius: 0.6
+    personal_space: 0.45
+    cohesion_strength: 0.4
+    preferred_side: left
+    reaction_time: 0.5
+    anxiety_gain: 1.9
+    impatience_gain: 1.7
+    trust_gain: 1.6
+    speed_mean: 1.3
+    speed_std: 0.25
+    pedestrian_field_of_view: 140.0
+    literature_sources:
+      - Sato2013_pedestrian_gender
+      - Willis2004_cross_culture
+  senior_male:
+    age_group: senior
+    gender: male
+    cultural_zone: europe
+    comfort_radius: 0.9
+    personal_space: 0.55
+    cohesion_strength: 0.2
+    preferred_side: right
+    reaction_time: 0.9
+    anxiety_gain: 1.3
+    impatience_gain: 1.1
+    trust_gain: 2.4
+    speed_mean: 0.85
+    speed_std: 0.12
+    pedestrian_field_of_view: 100.0
+    literature_sources:
+      - Wolff1973_senior_mobility
+      - Gorrini2016_complex_environment

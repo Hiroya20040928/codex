@@ -1,0 +1,11 @@
+# colcon
+build/
+install/
+log/
+
+# local temp
+tmp/
+*.swp
+*.swo
+*~
+.DS_Store

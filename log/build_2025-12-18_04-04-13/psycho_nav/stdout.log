@@ -1,0 +1,54 @@
+running egg_info
+creating ../build/psycho_nav/psycho_nav.egg-info
+writing ../build/psycho_nav/psycho_nav.egg-info/PKG-INFO
+writing dependency_links to ../build/psycho_nav/psycho_nav.egg-info/dependency_links.txt
+writing entry points to ../build/psycho_nav/psycho_nav.egg-info/entry_points.txt
+writing requirements to ../build/psycho_nav/psycho_nav.egg-info/requires.txt
+writing top-level names to ../build/psycho_nav/psycho_nav.egg-info/top_level.txt
+writing manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'
+reading manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'
+writing manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+copying psycho_nav/high_level_planner.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+copying psycho_nav/visualization.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+copying psycho_nav/psychology_model.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+copying psycho_nav/__init__.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+copying psycho_nav/slam_nav_bridge.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+copying psycho_nav/low_level_mpc.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+running install
+running install_lib
+creating /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+copying /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav/high_level_planner.py -> /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+copying /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav/visualization.py -> /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+copying /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav/psychology_model.py -> /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+copying /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav/__init__.py -> /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+copying /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav/slam_nav_bridge.py -> /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+copying /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav/low_level_mpc.py -> /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav
+byte-compiling /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav/high_level_planner.py to high_level_planner.cpython-310.pyc
+byte-compiling /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav/visualization.py to visualization.cpython-310.pyc
+byte-compiling /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav/psychology_model.py to psychology_model.cpython-310.pyc
+byte-compiling /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav/slam_nav_bridge.py to slam_nav_bridge.cpython-310.pyc
+byte-compiling /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav/low_level_mpc.py to low_level_mpc.cpython-310.pyc
+running install_data
+creating /home/hiroya0928/codex/install/psycho_nav/share/ament_index/resource_index/packages
+copying resource/psycho_nav -> /home/hiroya0928/codex/install/psycho_nav/share/ament_index/resource_index/packages
+copying package.xml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav
+creating /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config
+copying config/persona.yaml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config
+copying config/mpc.yaml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config
+creating /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/launch
+copying launch/gazebo_nav2.launch.py -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/launch
+creating /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/worlds
+copying worlds/tourist_square.world -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/worlds
+running install_egg_info
+Copying ../build/psycho_nav/psycho_nav.egg-info to /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav-0.1.0-py3.10.egg-info
+running install_scripts
+Installing high_level_planner script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+Installing low_level_mpc script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+Installing mpc_visualizer script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+Installing psychology_model script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+Installing slam_nav_bridge script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+writing list of installed files to '/home/hiroya0928/codex/build/psycho_nav/install.log'

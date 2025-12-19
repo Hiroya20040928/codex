@@ -1,0 +1,6 @@
+source;share/psycho_nav/hook/pythonpath.ps1
+source;share/psycho_nav/hook/pythonpath.dsv
+source;share/psycho_nav/hook/pythonpath.sh
+source;share/psycho_nav/hook/ament_prefix_path.ps1
+source;share/psycho_nav/hook/ament_prefix_path.dsv
+source;share/psycho_nav/hook/ament_prefix_path.sh

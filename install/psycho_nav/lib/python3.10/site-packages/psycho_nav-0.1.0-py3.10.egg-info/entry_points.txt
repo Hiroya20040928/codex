@@ -1,0 +1,6 @@
+[console_scripts]
+high_level_planner = psycho_nav.high_level_planner:main
+low_level_mpc = psycho_nav.low_level_mpc:main
+mpc_visualizer = psycho_nav.visualization:main
+psychology_model = psycho_nav.psychology_model:main
+slam_nav_bridge = psycho_nav.slam_nav_bridge:main

@@ -1,0 +1,39 @@
+[0.797s] Invoking command in '/home/hiroya0928/codex/psycho_nav': PYTHONPATH=/home/hiroya0928/codex/build/psycho_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/psycho_nav build --build-base /home/hiroya0928/codex/build/psycho_nav/build install --record /home/hiroya0928/codex/build/psycho_nav/install.log --single-version-externally-managed install_data
+[0.917s] /home/hiroya0928/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.917s]   warnings.warn(msg)
+[1.001s] running egg_info
+[1.015s] writing ../build/psycho_nav/psycho_nav.egg-info/PKG-INFO
+[1.016s] writing dependency_links to ../build/psycho_nav/psycho_nav.egg-info/dependency_links.txt
+[1.016s] writing entry points to ../build/psycho_nav/psycho_nav.egg-info/entry_points.txt
+[1.016s] writing requirements to ../build/psycho_nav/psycho_nav.egg-info/requires.txt
+[1.016s] writing top-level names to ../build/psycho_nav/psycho_nav.egg-info/top_level.txt
+[1.043s] reading manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'
+[1.045s] writing manifest file '../build/psycho_nav/psycho_nav.egg-info/SOURCES.txt'
+[1.045s] running build
+[1.046s] running build_py
+[1.046s] copying psycho_nav/high_level_planner.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+[1.046s] copying psycho_nav/visualization.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+[1.047s] copying psycho_nav/psychology_model.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+[1.048s] copying psycho_nav/__init__.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+[1.048s] copying psycho_nav/slam_nav_bridge.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+[1.048s] copying psycho_nav/low_level_mpc.py -> /home/hiroya0928/codex/build/psycho_nav/build/lib/psycho_nav
+[1.049s] running install
+[1.055s] running install_lib
+[1.070s] running install_data
+[1.070s] copying resource/psycho_nav -> /home/hiroya0928/codex/install/psycho_nav/share/ament_index/resource_index/packages
+[1.070s] copying package.xml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav
+[1.070s] copying config/persona.yaml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config
+[1.070s] copying config/mpc.yaml -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/config
+[1.071s] copying launch/gazebo_nav2.launch.py -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/launch
+[1.071s] copying worlds/tourist_square.world -> /home/hiroya0928/codex/install/psycho_nav/share/psycho_nav/worlds
+[1.071s] running install_egg_info
+[1.092s] removing '/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav-0.1.0-py3.10.egg-info' (and everything under it)
+[1.093s] Copying ../build/psycho_nav/psycho_nav.egg-info to /home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages/psycho_nav-0.1.0-py3.10.egg-info
+[1.095s] running install_scripts
+[1.206s] Installing high_level_planner script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+[1.206s] Installing low_level_mpc script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+[1.207s] Installing mpc_visualizer script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+[1.207s] Installing psychology_model script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+[1.207s] Installing slam_nav_bridge script to /home/hiroya0928/codex/install/psycho_nav/lib/psycho_nav
+[1.207s] writing list of installed files to '/home/hiroya0928/codex/build/psycho_nav/install.log'
+[1.231s] Invoked command in '/home/hiroya0928/codex/psycho_nav' returned '0': PYTHONPATH=/home/hiroya0928/codex/build/psycho_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hiroya0928/codex/install/psycho_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/psycho_nav build --build-base /home/hiroya0928/codex/build/psycho_nav/build install --record /home/hiroya0928/codex/build/psycho_nav/install.log --single-version-externally-managed install_data
