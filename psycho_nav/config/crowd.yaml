@@ -1,0 +1,35 @@
+crowd_simulator:
+  ros__parameters:
+    seed: 42
+    count: 10
+    prefix: pedestrian
+    group_probability: 0.4
+    group_min_size: 2
+    group_max_size: 4
+    center: [0.0, 0.0]
+    radius_min: 4.0
+    radius_max: 8.0
+    speed_mean: 0.7
+    speed_std: 0.15
+    body_radius: 0.25
+    height: 1.7
+    update_rate: 12.0
+    spawn_on_start: true
+    enable_collision: false
+    static_model: true
+    disable_gravity: true
+    model_style: cylinder
+    model_uri: model://walking_person
+    yaw_offset: -1.5708
+    enable_followers: false
+    followers_count: 1
+    follower_prefix: follower
+    follower_distance: 1.4
+    follower_lateral: 0.6
+    follower_speed: 1.0
+    follower_height: 1.7
+    enable_follower_camera: false
+    follower_camera_fov: 2.2
+    follower_camera_topic: /follower/camera/image_raw
+    follower_camera_info_topic: /follower/camera/camera_info
+    odom_topic: /odom

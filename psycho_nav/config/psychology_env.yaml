@@ -1,0 +1,6 @@
+environment:
+  side_lane_direction: [1.0, 0.0]
+  side_lane_center: [0.0, 0.0]
+  corridor_centerline: null
+  lane_centerline: null
+  signs: []

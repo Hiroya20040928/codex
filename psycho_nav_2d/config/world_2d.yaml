@@ -1,0 +1,54 @@
+world:
+  bounds:
+    min_x: -25.0
+    max_x: 25.0
+    min_y: -25.0
+    max_y: 25.0
+  resolution: 0.5
+  pixels_per_meter: 15
+  obstacles:
+    - x: -2.5
+      y: -1.5
+      w: 1.2
+      h: 4.0
+    - x: 3.0
+      y: 1.0
+      w: 2.0
+      h: 1.5
+  robot:
+    x: 0.0
+    y: 0.0
+    yaw: 0.0
+    radius: 0.25
+  people:
+    count: 14
+    speed_mean: 0.9
+    speed_std: 0.25
+    radius: 0.3
+    group_probability: 0.4
+    group_min_size: 2
+    group_max_size: 4
+    respawn_on_exit: true
+sim:
+  dt: 0.05
+  plan_rate: 1.0
+  horizon: 12
+  v_samples: 7
+  w_samples: 9
+  max_speed: 0.8
+  max_yaw_rate: 1.8
+  max_accel: 0.6
+  max_yaw_accel: 2.5
+  goal_tolerance: 0.3
+  min_command_speed: 0.08
+  obstacle_clearance: 0.25
+  planner_clearance: 0.35
+  dynamic_clearance: 0.2
+  dynamic_cost_scale: 8.0
+  dynamic_collision_cost: 1000000.0
+  path_weight: 0.6
+  goal_weight: 3.0
+  smooth_weight: 0.1
+  psych_weight: 0.4
+  heading_weight: 0.6
+  speed_weight: 0.3

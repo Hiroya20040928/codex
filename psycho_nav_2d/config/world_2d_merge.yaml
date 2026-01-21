@@ -1,0 +1,99 @@
+world:
+  bounds:
+    min_x: -18.0
+    max_x: 18.0
+    min_y: -10.0
+    max_y: 10.0
+  resolution: 0.5
+  pixels_per_meter: 18
+  obstacles:
+    - x: -18.0
+      y: -10.0
+      w: 36.0
+      h: 2.0
+    - x: -18.0
+      y: 8.0
+      w: 36.0
+      h: 2.0
+  robot:
+    x: -16.0
+    y: 0.0
+    yaw: 0.0
+    radius: 0.25
+  people:
+    groups:
+      - name: main_flow_fast
+        mode: flow
+        count: 8
+        speed_mean: 1.6
+        speed_std: 0.2
+        radius: 0.3
+        spawn_box: [-17.5, -15.0, -1.0, 1.0]
+        target_box: [15.0, 17.0, -1.0, 1.0]
+        respawn_on_target: true
+      - name: main_flow_slow
+        mode: flow
+        count: 8
+        speed_mean: 1.0
+        speed_std: 0.2
+        radius: 0.3
+        spawn_box: [-10.0, -8.0, -1.2, 1.2]
+        target_box: [15.0, 17.0, -1.2, 1.2]
+        respawn_on_target: true
+      - name: merge_flow
+        mode: flow
+        count: 8
+        speed_mean: 1.2
+        speed_std: 0.2
+        radius: 0.3
+        spawn_box: [-4.0, -2.0, 6.0, 8.0]
+        target_box: [6.0, 8.0, -1.0, 1.0]
+        respawn_on_target: true
+mpc:
+  plan_rate: 1.0
+  goal_tolerance: 0.3
+  goal_lock_radius: 1.0
+  goal_slow_radius: 2.0
+  goal_speed_min: 0.05
+  min_command_speed: 0.12
+  render_rate: 20.0
+  obstacles:
+    static_clearance: 0.25
+    dynamic_clearance: 0.1
+    dynamic_cost_scale: 3.0
+    dynamic_collision_cost: 1000000.0
+    yield_radius: 1.0
+    yield_speed: 0.0
+    guard_buffer: 0.05
+    static_cost_scale: 120.0
+    dynamic_range: 6.0
+    static_slow_radius: 1.0
+    static_speed_min: 0.15
+    corner_bias_weight: 1.2
+  high:
+    dt: 0.3
+    horizon: 25
+    iterations: 8
+    step_size: 0.5
+    max_speed: 1.3
+    max_yaw_rate: 1.3
+    smooth_weight: 0.18
+    goal_weight: 4.0
+    obstacle_weight: 0.9
+    psych_weight: 0.2
+    speed_weight: 1.1
+    path_weight: 0.8
+  low:
+    dt: 0.1
+    horizon: 12
+    iterations: 8
+    step_size: 0.7
+    max_speed: 1.2
+    max_yaw_rate: 1.5
+    smooth_weight: 0.15
+    track_weight: 3.6
+    heading_weight: 0.6
+    path_weight: 0.8
+    goal_weight: 0.8
+    obstacle_weight: 1.0
+    speed_weight: 1.3

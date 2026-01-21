@@ -1,0 +1,8 @@
+<root main_tree_to_execute="NavigateThroughPoses">
+  <BehaviorTree ID="NavigateThroughPoses">
+    <PipelineSequence name="NavigateThroughPosesSequence">
+      <ComputePathThroughPoses goals="{goals}" path="{path}" planner_id="GridBased"/>
+      <FollowPath path="{path}" controller_id="FollowPath"/>
+    </PipelineSequence>
+  </BehaviorTree>
+</root>

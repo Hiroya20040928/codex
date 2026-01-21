@@ -1,13 +1,33 @@
 short_horizon_mpc:
   ros__parameters:
-    mpc:
-      horizon: 14
-      dt: 0.2
-      max_speed: 1.0
-      max_yaw_rate: 1.2
-      wheelbase: 0.256
-      solver: shooting
-      weighting:
-        tracking: 1.0
-        smoothness: 0.4
-        psychological: 2.0
+    horizon: 12
+    dt: 0.1
+    max_speed: 0.8
+    min_speed: 0.0
+    max_yaw_rate: 1.8
+    min_yaw_rate: -1.8
+    max_accel: 0.6
+    max_yaw_accel: 2.5
+    wheelbase: 0.256
+    v_samples: 7
+    w_samples: 9
+    path_weight: 0.8
+    goal_weight: 3.0
+    control_weight: 0.05
+    smooth_weight: 0.1
+    psych_weight: 0.3
+    heading_weight: 0.6
+    speed_weight: 0.3
+    target_speed: 0.6
+    lookahead_distance: 0.8
+    goal_tolerance: 0.25
+    min_command_speed: 0.1
+    min_ped_distance: 0.6
+    max_psych_cost: 7.0
+    hard_penalty: 1000.0
+    costmap_topic: /local_costmap/costmap
+    costmap_obstacle_threshold: 80
+    costmap_unknown_penalty: 5.0
+    costmap_outside_penalty: 5.0
+    costmap_cost_scale: 0.5
+    use_ped_prediction: true

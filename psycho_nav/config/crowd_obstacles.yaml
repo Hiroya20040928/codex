@@ -1,0 +1,18 @@
+crowd_obstacle_publisher:
+  ros__parameters:
+    model_states_topic: /gazebo/model_states
+    fallback_model_states_topic: /model_states
+    pedestrian_prefix: pedestrian
+    frame_id: base_link
+    point_z: 0.0
+    inflate_radius: 0.4
+    ring_points: 0
+    publish_rate: 10.0
+    publish_empty: true
+    dynamic_speed_threshold: 0.15
+    prediction_horizon: 1.2
+    prediction_steps: 3
+    publish_static: true
+    publish_predicted: false
+    use_relative_velocity: true
+    odom_topic: /odom

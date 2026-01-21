@@ -1,0 +1,171 @@
+world:
+  bounds:
+    min_x: -12.0
+    max_x: 12.0
+    min_y: -12.0
+    max_y: 12.0
+  resolution: 0.5
+  pixels_per_meter: 18
+  obstacles:
+    - x: -12.0
+      y: -12.0
+      w: 24.0
+      h: 1.0
+    - x: -12.0
+      y: 11.0
+      w: 24.0
+      h: 1.0
+    - x: -12.0
+      y: -12.0
+      w: 1.0
+      h: 24.0
+    - x: 11.0
+      y: -12.0
+      w: 1.0
+      h: 24.0
+    - x: -5.0
+      y: -5.0
+      w: 10.0
+      h: 10.0
+  robot:
+    x: -9.0
+    y: -9.0
+    yaw: 0.0
+    radius: 0.25
+  people:
+    groups:
+      - name: left_flow_top
+        mode: flow
+        count: 4
+        speed_mean: 1.0
+        speed_std: 0.15
+        radius: 0.3
+        spawn_box: [-11.0, -8.0, 9.5, 10.5]
+        target_box: [8.0, 11.0, 9.5, 10.5]
+        respawn_on_target: true
+      - name: left_flow_right
+        mode: flow
+        count: 4
+        speed_mean: 1.0
+        speed_std: 0.15
+        radius: 0.3
+        spawn_box: [9.5, 10.5, 8.0, 11.0]
+        target_box: [9.5, 10.5, -11.0, -8.0]
+        respawn_on_target: true
+      - name: left_flow_bottom
+        mode: flow
+        count: 4
+        speed_mean: 1.0
+        speed_std: 0.15
+        radius: 0.3
+        spawn_box: [8.0, 11.0, -10.5, -9.5]
+        target_box: [-11.0, -8.0, -10.5, -9.5]
+        respawn_on_target: true
+      - name: left_flow_left
+        mode: flow
+        count: 4
+        speed_mean: 1.0
+        speed_std: 0.15
+        radius: 0.3
+        spawn_box: [-10.5, -9.5, -11.0, -8.0]
+        target_box: [-10.5, -9.5, 8.0, 11.0]
+        respawn_on_target: true
+      - name: standing_group
+        mode: static
+        count: 4
+        radius: 0.35
+        spawn_box: [-9.0, -7.0, 0.5, 2.5]
+      - name: standing_group_2
+        mode: static
+        count: 4
+        radius: 0.35
+        spawn_box: [6.5, 9.0, -2.0, -0.5]
+sim:
+  dt: 0.1
+  plan_rate: 1.5
+  horizon: 12
+  v_samples: 7
+  w_samples: 9
+  max_speed: 1.0
+  max_yaw_rate: 1.6
+  max_accel: 1.0
+  max_yaw_accel: 3.0
+  goal_tolerance: 0.3
+  min_command_speed: 0.08
+  obstacle_clearance: 0.4
+  planner_clearance: 0.6
+  dynamic_clearance: 0.0
+  dynamic_cost_scale: 3.0
+  dynamic_collision_cost: 1000000.0
+  guard_buffer: 0.08
+  static_cost_scale: 160.0
+  dynamic_range: 2.5
+  path_weight: 0.8
+  goal_weight: 3.0
+  smooth_weight: 0.1
+  psych_weight: 0.3
+  heading_weight: 0.6
+  speed_weight: 0.4
+mpc:
+  plan_rate: 1.0
+  goal_tolerance: 0.3
+  goal_lock_radius: 1.0
+  goal_slow_radius: 2.0
+  goal_speed_min: 0.08
+  min_command_speed: 0.12
+  render_rate: 10.0
+  obstacles:
+    static_clearance: 0.6
+    planner_clearance: 0.8
+    dynamic_clearance: 0.0
+    dynamic_cost_scale: 0.3
+    dynamic_collision_cost: 1000000.0
+    yield_radius: 0.0
+    yield_speed: 0.0
+    guard_buffer: 0.08
+    guard_escape_steps: 2
+    reverse_speed: 0.2
+    static_cost_scale: 300.0
+    dynamic_range: 2.5
+    static_slow_radius: 1.3
+    static_speed_min: 0.25
+    corner_bias_weight: 2.0
+  path_ref_threshold: 0.8
+  high:
+    dt: 0.3
+    horizon: 20
+    iterations: 6
+    step_size: 0.5
+    max_speed: 1.3
+    max_yaw_rate: 1.3
+    smooth_weight: 0.18
+    goal_weight: 4.0
+    obstacle_weight: 0.9
+    psych_weight: 0.2
+    speed_weight: 1.3
+    path_weight: 3.5
+  low:
+    dt: 0.1
+    horizon: 10
+    iterations: 6
+    step_size: 0.7
+    max_speed: 1.2
+    max_yaw_rate: 1.5
+    smooth_weight: 0.15
+    track_weight: 5.0
+    heading_weight: 0.8
+    path_weight: 2.6
+    goal_weight: 0.8
+    obstacle_weight: 1.0
+    speed_weight: 1.6
+dwb:
+  enabled: true
+  path_align_scale: 24.0
+  path_dist_scale: 24.0
+  goal_dist_scale: 36.0
+  goal_align_scale: 8.0
+  obstacle_scale: 1.0
+  twirling_scale: 1.0
+  prefer_forward_scale: 4.0
+  oscillation_scale: 4.0
+  progress_scale: 8.0
